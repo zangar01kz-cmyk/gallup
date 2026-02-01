@@ -1,0 +1,631 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>gallup homework</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <style>
+      body {
+        position: relative;
+      }
+      navbar {
+        position: absolute;
+        z-index: 3;
+        position: fixed;
+        box-shadow: 2px 0px 10px;
+      }
+      .flowing-div {
+        position: absolute;
+        bottom: 0;
+        z-index: 4;
+        position: fixed;
+      }
+      .image:hover {
+        transform: scale(1.05);
+      }
+
+      .flag-image:hover {
+        transform: scale(1.05);
+      }
+      span:hover {
+        text-decoration: underline;
+      }
+      h2:hover {
+        text-decoration: underline;
+      }
+      .trend p:hover {
+        text-decoration: underline;
+      }
+      .grafic1:hover {
+        transform: scale(1.03);
+      }
+      .grafic2:hover {
+        transform: scale(1.03);
+      }
+      .grafic3:hover {
+        transform: scale(1.03);
+      }
+      .grafic4:hover {
+        transform: scale(1.03);
+      }
+      .grafic5:hover {
+        transform: scale(1.03);
+      }
+      .grafic6:hover {
+        transform: scale(1.03);
+      }
+      .burger-menu {
+        display: none;
+      }
+
+      .overlay {
+        position: fixed;
+        top: 0;
+        left: 0;
+        display: none;
+        width: 100%;
+        height: 100%;
+        z-index: 4;
+        background: rgba(12, 12, 12, 0.7);
+      }
+      .searching-appear {
+        display: none;
+      }
+    </style>
+  </head>
+
+  <body class="flex flex-col min-h-screen">
+    <navbar
+      class="fixed top-0 left-0 w-full bg-white z-3 flex items-center justify-between px-4 lg:px-6 py-3"
+    >
+      <div class="text flex items-center gap-4">
+        <img class="menu md:hidden" src="images/icon-menu.svg" />
+        <h1 class="text-[28px] md:text-[40px] font-serif">GALLUP</h1>
+        <span class="hidden md:block">Workplace Advisory</span>
+        <span class="hidden md:block">CliftonStrengh</span>
+        <span class="hidden md:block">Research & Polling</span>
+        <span class="hidden md:block">Courses & Events</span>
+        <span class="hidden md:block">News & Insigths</span>
+      </div>
+      <div class="sign flex items-center gap-4">
+        <span class="hidden md:block">Shop</span>
+        <span class="hidden md:block">Sign In</span>
+        <img class="search w-10 h-8" src="images/search.png" />
+      </div>
+    </navbar>
+
+    <div class="h-20"></div>
+    <div class="overlay"></div>
+    <div class="under_navbar hidden md:flex gap-3 justify-end px-6 py-10">
+      <p class="border-r px-2">About Us</p>
+      <p class="border-r px-2">Careers</p>
+      <p class="border-r px-2">Contact Us</p>
+      <p>Subscribe</p>
+    </div>
+
+    <nav
+      class="burger-menu flex flex-col p-10 gap-5 absolute top-20 bg-white w-full h-full"
+    >
+      <div class="burger-menu-1 flex flex-col gap-5 border-b-2 pb-10">
+        <div class="s flex justify-between">
+          <span class="text-[25px]">Workplace Advisory</span>
+          <span>></span>
+        </div>
+        <div class="s flex justify-between">
+          <span class="text-[25px]">CliftonStrengh</span>
+
+          <span>></span>
+        </div>
+        <div class="s flex justify-between">
+          <span class="text-[25px]">Research & Polling</span>
+          <span>></span>
+        </div>
+        <div class="s flex justify-between">
+          <span class="text-[25px]">Courses & Events</span>
+
+          <span>></span>
+        </div>
+      </div>
+
+      <div class="burger-menu-2 flex flex-col gap-5">
+        <p class="text-[20px]">About Us</p>
+        <p class="text-[20px]">Careers</p>
+        <p class="text-[20px]">Contact Us</p>
+        <p class="text-[20px]">Subscribe</p>
+      </div>
+    </nav>
+
+    <div
+      class="searching-appear absolute z-5 left-30 top-30 flex items-center w-90% border-b-2 p-10 text-white"
+    >
+      <img
+        class="close-search absolute -top-15 right-10"
+        src="images/icon-menu-close-2.svg"
+      />
+      <div class="input flex w-80%">
+        <input
+          class="typer text-[60px] w-250"
+          type="text"
+          placeholder="Type something ..."
+        />
+        <button
+          class="border-2 border-white text-white w-30 h-10 hover:bg-white hover:text-gray-700"
+        >
+          search
+        </button>
+      </div>
+    </div>
+    <div
+      class="flowing-div gap-7 h-[90px] lg:flex w-full md:w-[1500px] mx-auto bg-gray-200 px-6 py-3 items-center justify-center"
+    >
+      <h1 class="text-[22px] lg:text-[28px] font-serif font-semibold">
+        Get Our Insights Direct to Your Inbox
+      </h1>
+      <input
+        class="bg-white h-[45px] p-2 w-[400px] max-w-full"
+        placeholder="Your Email Address.."
+      />
+      <button class="bg-green-700 px-6 h-[45px] text-white hover:bg-green-900">
+        SIGN UP
+      </button>
+    </div>
+
+    <div class="page flex flex-col gap-16">
+      <div
+        class="workplace grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 px-4 max-w-7xl mx-auto py-10"
+      >
+        <div class="workplace1">
+          <img class="image w-full" src="images/header-image-1.webp" />
+          <div class="text py-3 flex flex-col gap-2">
+            <span class="text-green-700">Workplace</span>
+            <h2 class="text-[25px] font-serif font-bold">
+              U.S Employee Engagement Declines From 2020 Peak
+            </h2>
+
+            <p class="text-[20px] md:text-[15px]">
+              Employee engagement has fallen from its 2020 peak, with sharp
+              drops among younger workers as role clarity, feeling cared about
+              and development erode
+            </p>
+          </div>
+        </div>
+
+        <div class="workplace2">
+          <img class="image w-full" src="images/header-image-2.webp" />
+          <div class="text py-3 flex flex-col gap-2">
+            <span class="text-green-700">Workplace</span>
+            <h2 class="text-[25px] font-serif font-bold">
+              Frequent use of AI in the Workspace <br />Continued to Rise in Q4
+            </h2>
+            <p class="text-[20px] md:text-[15px]">
+              Frequent use of AI in the workplace has continued to rise, while
+              overall use has remained level. Use varies widely by industry,
+              role type and job level.
+            </p>
+          </div>
+        </div>
+
+        <div class="workplace3">
+          <img class="image w-full" src="images/header-image-3.webp" />
+          <div class="text py-3 flex flex-col gap-2">
+            <span class="text-green-700">Workplace</span>
+            <h2 class="text-[25px] font-serif font-bold">
+              Span of Control : What's the optional Team Size for Managers ?
+            </h2>
+          </div>
+          <p class="text-[20px] md:text-[15px]">
+            The ideal span of control isn't universal. Gallup research shows
+            that a manager's talent and how they spend their time affect
+            performance when managing larger teams.
+          </p>
+        </div>
+      </div>
+
+      <div
+        class="flag_and_trend grid grid-cols-1 lg:grid-cols-4 gap-5 px-4 max-w-7xl mx-auto"
+      >
+        <div
+          class="flag lg:col-span-3 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6"
+        >
+          <div class="flag flex flex-col md:flex-row gap-5">
+            <div class="flag1">
+              <img class="flag-image w-full h-auto" src="images/flag1.webp" />
+              <div class="text leading-7 py-4">
+                <span class="text-green-700">World</span>
+                <h2 class="text-[17px] md:w-[280px] font-serif font-bold">
+                  U.S leadership Approval Drops Among NATO Allies
+                </h2>
+                <p class="w-full md:w-[270px] text-[15px]">
+                  U.S. leadership approval within NATO countries fell sharply in
+                  2025, dropping 14 percentage points to 21%.
+                </p>
+              </div>
+            </div>
+
+            <div class="flag2">
+              <img class="flag-image w-full h-auto" src="images/flag2.webp" />
+              <div class="text leading-7 py-4">
+                <span class="text-green-700">Workplace</span>
+                <h2 class="text-[17px] font-serif font-bold">
+                  When Good Frontline Workers Make Bad Super
+                </h2>
+                <p class="md:w-[270px] text-[15px]">
+                  Promoting top frontline performers into supervisors can
+                  backfire. Gallup data show why promoting based on supervisory
+                  talent and offering managerial training matters.
+                </p>
+              </div>
+            </div>
+            <div class="flag3">
+              <img class="flag-image w-full h-auto" src="images/flag3.webp" />
+              <div class="text leading-7 py-4">
+                <span class="text-green-700">Politics</span>
+                <h2 class="text-[17px] font-serif font-bold md:w-[280px]">
+                  New High of 45% in U.S. Identify as Political Independents
+                </h2>
+                <p class="md:w-[270px] text-[15px]">
+                  U.S. leadership approval within NATO countries fell sharply in
+                  2025, dropping 14 percentage points to 21%.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="trend flex flex-col gap-5">
+          <h2 class="text-[30px] font-serif font-bold">Trending Insights</h2>
+          <div class="mini-trend p-2 border-l-5 border-green-700 border-b-1">
+            <p class="font-semibold font-serif">
+              Volunteerism Has Recovered From Pandemic Low
+            </p>
+          </div>
+          <div class="mini-trend p-2 border-l-5 border-green-700 border-b-1">
+            <p class="font-semibold font-serif">
+              Perceived Threat From Big Business Growing
+            </p>
+          </div>
+          <div class="mini-trend p-2 border-l-5 border-green-700 border-b-1">
+            <p class="font-semibold font-serif">
+              How Russia's and Ukraine's Neighbors
+            </p>
+          </div>
+          <div class="mini-trend p-2 border-l-5 border-green-700 border-b-1">
+            <p class="font-semibold font-serif">
+              EU Earns Steady, High Approval Across the Bloc
+            </p>
+          </div>
+          <div class="mini-trend p-2 border-l-5 border-green-700 border-b-1">
+            <p class="font-semibold font-serif">
+              Nurses Continue to Lead in Honesty and Ethics Ratings
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="indicators px-4 max-w-7xl mx-auto flex flex-col gap-6">
+        <div class="ar flex justify-between items-center">
+          <div class="arr">
+            <h1 class="text-[40px] font-serif font-bold">Global Indicators</h1>
+            <p class="text-[20px]">
+              Measuring progress on what matters most to workplaces and
+              societies at large.
+            </p>
+          </div>
+          <img class="w-25 h-12" src="images/arrows2-removebg-preview.png" />
+        </div>
+        <div
+          class="grafics grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-5"
+        >
+          <div
+            class="grafic1 flex flex-col gap-5 border-1 border-gray-400 h-[260px]"
+          >
+            <img class="w-full h-auto" src="images/grafic1.webp" />
+            <div class="span flex flex-col p-3">
+              <span class="text-green-700">INDICATOR</span>
+              <span class="text-[17px] font-serif font-bold"
+                >Employee Engagement</span
+              >
+            </div>
+          </div>
+          <div
+            class="grafic2 flex flex-col gap-5 border-1 border-gray-400 h-[260px]"
+          >
+            <img class="w-full h-auto" src="images/grafic2.webp" />
+            <div class="span flex flex-col p-3">
+              <span class="text-green-700">INDICATOR</span>
+              <span class="text-[17px] font-serif font-bold"
+                >Artificial Intelligence</span
+              >
+            </div>
+          </div>
+          <div
+            class="grafic3 flex flex-col gap-5 border-1 border-gray-400 h-[260px]"
+          >
+            <img class="w-full h-auto" src="images/grafic3.webp" />
+            <div class="span flex flex-col p-3">
+              <span class="text-green-700">INDICATOR</span>
+              <span class="text-[17px] font-serif font-bold">Hybrid Work</span>
+            </div>
+          </div>
+          <div
+            class="grafic4 flex flex-col gap-5 border-1 border-gray-400 h-[260px]"
+          >
+            <img class="w-full h-auto" src="images/grafic4.webp" />
+            <div class="span flex flex-col p-3">
+              <span class="text-green-700">INDICATOR</span>
+              <span class="text-[17px] font-serif font-bold"
+                >Economic Performance and Financial Security</span
+              >
+            </div>
+          </div>
+          <div
+            class="grafic5 flex flex-col gap-5 border-1 border-gray-400 h-[260px]"
+          >
+            <img class="w-full h-auto" src="images/grafic5.webp" />
+            <div class="span flex flex-col p-3">
+              <span class="text-green-700">INDICATOR</span>
+              <span class="text-[17px] font-serif font-bold"
+                >Life Evaluation Index</span
+              >
+            </div>
+          </div>
+          <div
+            class="grafic6 flex flex-col gap-5 border-1 border-gray-400 h-[260px]"
+          >
+            <img class="w-full h-auto" src="images/grafic6.webp" />
+            <div class="span flex flex-col p-3">
+              <span class="text-green-700">INDICATOR</span>
+              <span class="text-[17px] font-serif font-bold"
+                >Employee Retention & Attraction</span
+              >
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="health relative">
+        <img class="w-full h-90 md:h-auto" src="images/diagram.webp" />
+        <div
+          class="health-text absolute top-10 left-2 lg:left-55 lg:top-20 flex flex-col justify-center items-center text-center px-4 gap-5"
+        >
+          <span class="text-green-500">FEATURED RESEARCH</span>
+          <h1
+            class="text-white text-[30px] lg:text-[45px] font-serif font-semibold"
+          >
+            West Health-Gallup Center on Healthcare
+          </h1>
+          <p class="text-gray-200 lg:w-[850px] text-[15px] font-normal">
+            The West Health-Gallup Center on Healthcare in America delivers
+            rigorous research and data-driven insights to elevate public voices
+            and drive meaningful conversations about the nation's healthcare
+            system.
+          </p>
+
+          <button class="bg-green-700 px-6 py-2 text-white hover:bg-green-900">
+            VISIT THE CENTER
+          </button>
+        </div>
+      </div>
+      <div
+        class="rankings px-4 max-w-7xl mx-auto flex flex-col lg:flex-row gap-5 justify-start items-start"
+      >
+        <div class="rank-left flex flex-col gap-5">
+          <h1 class="text-[35px] font-semibold font-serif">
+            New State Rankings Expose<br />
+            Cracks in America’s <br />Healthcare System
+          </h1>
+          <p class="w-[600px] text-[15px] lg:text-[20px] font-light">
+            A first-of-its-kind West Health-Gallup study shows that America’s
+            healthcare system is not working for everyone, offering a
+            state-by-state look at how people experience cost, quality and
+            access to care across all 50 states and the District of Columbia.
+          </p>
+        </div>
+        <div class="rank-right flex flex-col md:flex-row gap-5 justify-start">
+          <img class="w-full md:w-[300px] h-auto" src="images/wellbeing.webp" />
+          <div class="text">
+            <span class="text-green-700">WELLBEING</span>
+            <h1 class="text-[20px] md:text-[15px] font-semibold font-serif">
+              How do americans experience Healthcarein their state?
+            </h1>
+          </div>
+        </div>
+      </div>
+      <div class="report-and-text flex flex-col gap-5 px-25 bg-gray-100 py-15">
+        <div class="div flex items-start justify-between">
+          <h1 class="text-[30px] font-semibold font-serif text-start">
+            More Reports
+          </h1>
+          <img class="w-25 h-12" src="images/arrows2-removebg-preview.png" />
+        </div>
+        <div
+          class="reports gap-10 flex flex-col md:flex-row md:gap-5 items-center"
+        >
+          <div
+            class="report1 bg-white flex flex-col w-full h-auto gap-5 md:w-[300px] md:h-[280px]"
+          >
+            <img
+              class="w-full h-auto md:w-[300px] md:h-[150px]"
+              src="images/report1.webp"
+            />
+            <div class="span flex flex-col p-3">
+              <span class="text-green-700">INDICATOR</span>
+              <span class="text-[17px] font-serif font-bold"
+                >State of the Global Workplace 2025</span
+              >
+            </div>
+          </div>
+          <div
+            class="report2 bg-white w-full h-auto flex flex-col gap-5 md:w-[300px] md:h-[280px]"
+          >
+            <img
+              class="w-full h-auto md:w-[300px] md:h-[150px]"
+              src="images/report2.webp"
+            />
+            <div class="span flex flex-col p-3">
+              <span class="text-green-700">INDICATOR</span>
+              <span class="text-[17px] font-serif font-bold"
+                >State of the World’s Emotional Health 2025</span
+              >
+            </div>
+          </div>
+          <div
+            class="report3 w-full h-auto bg-white flex flex-col gap-5 md:w-[300px] md:h-[280px]"
+          >
+            <img
+              class="w-full h-auto md:w-[300px] md:h-[150px]"
+              src="images/report3.webp"
+            />
+            <div class="span flex flex-col p-3">
+              <span class="text-green-700">INDICATOR</span>
+              <span class="text-[17px] font-serif font-bold"
+                >World Happiness Report</span
+              >
+            </div>
+          </div>
+          <div
+            class="report4 w-full h-auto bg-white flex flex-col gap-5 md:w-[300px] md:h-[280px]"
+          >
+            <img
+              class="w-full h-auto md:w-[300px] md:h-[150px]"
+              src="images/report4.webp"
+            />
+            <div class="span flex flex-col p-3">
+              <span class="text-green-700">INDICATOR</span>
+              <span class="text-[17px] font-serif font-bold"
+                >Global Insights on Leadership</span
+              >
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div
+        class="analytics max-w-7xl mx-auto px-3 flex flex-col gap-10 md:flex-row py-10 border-b-4 border-green-700"
+      >
+        <div class="flex flex-col gap-6">
+          <span class="text-green-700 font-semibold tracking-wide">
+            ABOUT GALLUP
+          </span>
+
+          <h1 class="text-[40px] font-serif font-semibold">
+            Analytics & Advice<br />
+            That Empower<br />
+            Leaders
+          </h1>
+
+          <p class="md:w-[410px] text-gray-600 text-[23px] font-light">
+            We provide data no one else has, to help you make decisions no one
+            else can. And we go beyond research to help your organization
+            maximize human potential.
+          </p>
+          <span class="text-green-700 font-semibold cursor-pointer">
+            LEARN MORE ABOUT US →
+          </span>
+        </div>
+
+        <div class="grid grid-cols-2 lg:grid-cols-4 gap-5">
+          <div class="card1 border rounded-[5px] p-4 flex flex-col gap-4">
+            <span class="text-green-700 font-semibold">OUR EXPERIENCE</span>
+            <h3 class="text-2xl font-serif font-bold">90+ years</h3>
+            <p class="text-gray-700">
+              of public opinion survey research expertise.
+            </p>
+            <span class="font-semibold">See our latest insights →</span>
+          </div>
+
+          <div class="card2 border rounded-[5px] p-4 flex flex-col gap-4">
+            <span class="text-green-700 font-semibold">OUR SCALE</span>
+            <h3 class="text-2xl font-serif font-bold">98%+</h3>
+            <p class="text-gray-700">
+              of the world's population is represented by Gallup's World Poll.
+            </p>
+            <span class="font-semibold">Learn about our research →</span>
+          </div>
+
+          <div class="card3 border rounded-[5px] p-4 flex flex-col gap-4">
+            <span class="text-green-700 font-semibold">OUR CLIENTS</span>
+            <h3 class="text-2xl font-serif font-bold">4,000+</h3>
+            <p class="text-gray-700">
+              organizations use our workplace performance platform.
+            </p>
+            <span class="font-semibold">Explore the platform →</span>
+          </div>
+
+          <div class="card4 border rounded-[5px] p-6 flex flex-col gap-4">
+            <span class="text-green-700 font-semibold">OUR IMPACT</span>
+            <h3 class="text-2xl font-serif font-bold">36M+</h3>
+            <p class="text-gray-700">
+              people have discovered their CliftonStrengths.
+            </p>
+            <span class="font-semibold">Learn about CliftonStrengths →</span>
+          </div>
+
+          <div
+            class="comment-card border p-8 flex rounded-[5px] flex-col gap-4 col-span-2 lg:col-span-4"
+          >
+            <h2 class="text-4xl font-serif font-semibold">Connect With Us</h2>
+            <p class="text-gray-700">
+              Learn how we can help you solve your most important challenges.
+            </p>
+
+            <div class="flex justify-between items-center">
+              <span class="font-semibold cursor-pointer"> Contact Us → </span>
+              <img src="images/icons.png" class="w-40" alt="social icons" />
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <footer class="flex flex-col gap-15 px-4 max-w-7xl mx-auto py-12">
+        <div class="footer1 flex flex-col gap-10 md:flex-row justify-evenly">
+          <div class="f1 flex flex-col gap-5 items-start justify-start">
+            <h1 class="text-[30px] font-serif">GALLUP</h1>
+            <img class="w-[180px] h-auto" src="images/icons.png" />
+          </div>
+          <div class="f2 flex flex-col gap-3">
+            <span>About Us </span>
+            <span>Careers </span>
+            <span>Locatiopns </span>
+            <span>News</span>
+            <span>Store</span>
+          </div>
+          <div class="f3 flex flex-col gap-3 md:border-r-1 md:px-15">
+            <span>Media center </span>
+            <span>Gallup speakers </span>
+            <span>Customer Support </span>
+            <button class="bg-green-700 w-30 h-8 hover:bg-green-900">
+              CONTACT US
+            </button>
+          </div>
+          <div class="f4 flex flex-col gap-2">
+            <p>Subscribe to Our Latest Insights</p>
+            <div class="n flex gap-2">
+              <input
+                class="bg-gray-200 p-2 w-full md:w-[300px]"
+                type="text"
+                placeholder="Your Email Address.."
+              />
+              <button class="bg-green-700 w-25 h-10 hover:bg-green-900">
+                SIGN UP
+              </button>
+            </div>
+          </div>
+        </div>
+        <div
+          class="footer2 flex flex-col items-start md:flex-row gap-5 md:items-center px-30"
+        >
+          <span>Copyright © 2026 Gallup, Inc. All rights reserved. </span>
+          <span>Cookie Preferences </span>
+          <span>Privacy Settings </span>
+          <span>Legal </span>
+          <span>Do Not sell or copy my personal info </span>
+          <span>Califirnia Colllection Notice </span>
+        </div>
+      </footer>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
